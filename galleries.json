@@ -31989,6 +31989,292 @@
 					]
 				}
 			]
+		},
+		{
+			"id": "59",
+			"title": "59",
+			"photos": [
+				{
+					"id": "59-meow6891",
+					"file": "photos/59/MEOW6891.JPG",
+					"exif": {
+						"make": "FUJIFILM",
+						"model": "X-T30",
+						"lens": "XF18-55mmF2.8-4 R LM OIS",
+						"fNumber": 4.5,
+						"exposureTime": "1/180",
+						"iso": 320,
+						"focalLength": 18,
+						"focalLength35mm": 27,
+						"dateTaken": "2026-12-05T14:26:50.000Z"
+					},
+					"tags": [
+						"winter",
+						"snow",
+						"trees",
+						"path",
+						"landscape",
+						"cold",
+						"peaceful",
+						"white",
+						"nature",
+						"scenic",
+						"frosty",
+						"dawn",
+						"serene",
+						"quiet"
+					]
+				},
+				{
+					"id": "59-meow6892",
+					"file": "photos/59/MEOW6892.JPG",
+					"exif": {
+						"make": "FUJIFILM",
+						"model": "X-T30",
+						"lens": "XF18-55mmF2.8-4 R LM OIS",
+						"fNumber": 4.5,
+						"exposureTime": "1/170",
+						"iso": 320,
+						"focalLength": 18,
+						"focalLength35mm": 27,
+						"dateTaken": "2026-12-05T14:34:25.000Z"
+					},
+					"tags": [
+						"winter",
+						"snow",
+						"trees",
+						"path",
+						"landscape",
+						"peaceful",
+						"cold",
+						"white",
+						"nature",
+						"scenic",
+						"frosty",
+						"dawn",
+						"morning"
+					]
+				},
+				{
+					"id": "59-meow6894",
+					"file": "photos/59/MEOW6894.JPG",
+					"exif": {
+						"make": "FUJIFILM",
+						"model": "X-T30",
+						"lens": "XF18-55mmF2.8-4 R LM OIS",
+						"fNumber": 5.6,
+						"exposureTime": "1/600",
+						"iso": 320,
+						"focalLength": 18,
+						"focalLength35mm": 27,
+						"dateTaken": "2026-12-05T14:45:25.000Z"
+					},
+					"tags": [
+						"tower",
+						"snow",
+						"fog",
+						"trees",
+						"bench",
+						"staircase",
+						"landscape",
+						"winter",
+						"cold",
+						"white",
+						"gray",
+						"mysterious",
+						"serene",
+						"dawn"
+					]
+				},
+				{
+					"id": "59-meow6896",
+					"file": "photos/59/MEOW6896.JPG",
+					"exif": {
+						"make": "FUJIFILM",
+						"model": "X-T30",
+						"lens": "XF70-300mmF4-5.6 R LM OIS WR",
+						"fNumber": 5.6,
+						"exposureTime": "1/80",
+						"iso": 320,
+						"focalLength": 300,
+						"focalLength35mm": 450,
+						"dateTaken": "2026-12-05T14:53:33.000Z"
+					},
+					"tags": [
+						"woodpecker",
+						"snow",
+						"tree",
+						"winter",
+						"bird",
+						"nature",
+						"cold",
+						"white",
+						"brown",
+						"branch",
+						"frost",
+						"peaceful",
+						"daytime",
+						"landscape"
+					]
+				},
+				{
+					"id": "59-meow6898",
+					"file": "photos/59/MEOW6898.JPG",
+					"exif": {
+						"make": "FUJIFILM",
+						"model": "X-T30",
+						"lens": "XF70-300mmF4-5.6 R LM OIS WR",
+						"fNumber": 5.6,
+						"exposureTime": "1/1000",
+						"iso": 4000,
+						"focalLength": 300,
+						"focalLength35mm": 450,
+						"dateTaken": "2026-12-05T14:53:42.000Z"
+					},
+					"tags": [
+						"woodpecker",
+						"tree",
+						"snow",
+						"winter",
+						"bird",
+						"nature",
+						"cold",
+						"branch",
+						"frost",
+						"white",
+						"brown",
+						"peaceful",
+						"daytime",
+						"landscape"
+					]
+				},
+				{
+					"id": "59-meow6918",
+					"file": "photos/59/MEOW6918.JPG",
+					"exif": {
+						"make": "FUJIFILM",
+						"model": "X-T30",
+						"lens": "XF70-300mmF4-5.6 R LM OIS WR",
+						"fNumber": 5.6,
+						"exposureTime": "1/1000",
+						"iso": 4000,
+						"focalLength": 300,
+						"focalLength35mm": 450,
+						"dateTaken": "2026-12-05T14:54:39.000Z"
+					},
+					"tags": [
+						"woodpecker",
+						"tree",
+						"snow",
+						"winter",
+						"bird",
+						"nature",
+						"cold",
+						"branch",
+						"feather",
+						"white",
+						"brown",
+						"red",
+						"gray",
+						"peaceful",
+						"morning"
+					]
+				},
+				{
+					"id": "59-meow6920",
+					"file": "photos/59/MEOW6920.JPG",
+					"exif": {
+						"make": "FUJIFILM",
+						"model": "X-T30",
+						"lens": "XF18-55mmF2.8-4 R LM OIS",
+						"fNumber": 2.8,
+						"exposureTime": "1/1000",
+						"iso": 500,
+						"focalLength": 18,
+						"focalLength35mm": 27,
+						"dateTaken": "2026-12-05T14:57:35.000Z"
+					},
+					"tags": [
+						"trees",
+						"snow",
+						"path",
+						"winter",
+						"landscape",
+						"cold",
+						"peaceful",
+						"white",
+						"frosty",
+						"branch",
+						"trail",
+						"nature",
+						"scenic",
+						"serene",
+						"day"
+					]
+				},
+				{
+					"id": "59-meow6921",
+					"file": "photos/59/MEOW6921.JPG",
+					"exif": {
+						"make": "FUJIFILM",
+						"model": "X-T30",
+						"lens": "XF18-55mmF2.8-4 R LM OIS",
+						"fNumber": 2.8,
+						"exposureTime": "1/1000",
+						"iso": 640,
+						"focalLength": 18,
+						"focalLength35mm": 27,
+						"dateTaken": "2026-12-05T14:57:55.000Z"
+					},
+					"tags": [
+						"trees",
+						"snow",
+						"winter",
+						"landscape",
+						"cold",
+						"peaceful",
+						"white",
+						"frosty",
+						"branch",
+						"bark",
+						"nature",
+						"scenic",
+						"serene",
+						"daytime"
+					]
+				},
+				{
+					"id": "59-meow6926",
+					"file": "photos/59/MEOW6926.JPG",
+					"exif": {
+						"make": "FUJIFILM",
+						"model": "X-T30",
+						"lens": "XF18-55mmF2.8-4 R LM OIS",
+						"fNumber": 3.2,
+						"exposureTime": "1/100",
+						"iso": 320,
+						"focalLength": 20,
+						"focalLength35mm": 29,
+						"dateTaken": "2026-12-05T15:18:41.000Z"
+					},
+					"tags": [
+						"winter",
+						"snow",
+						"trees",
+						"landscape",
+						"path",
+						"stump",
+						"cold",
+						"peaceful",
+						"morning",
+						"white",
+						"frost",
+						"nature",
+						"solitude",
+						"scenic"
+					]
+				}
+			]
 		}
 	]
 }
